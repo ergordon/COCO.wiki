@@ -17,10 +17,5 @@ The 3-axis CNC microscope array interrogator (renamed COCO) will be capable of r
 Multi-mode micropropulsion is a potential game-changing technology enabling small satellites with unprecedented mission flexibility. Multi-mode propulsion utilizes two or more propulsion methods on a single spacecraft with a high-thrust mode and a high-specific impulse mode. In order to achieve this task, a thruster array containing thousands of micro-channels is used. Throughout it’s development, the array is exposed to a number of factors that affect the integrity of the channels. The 3-axis CNC microscope array interrogator is a system capable of thorough interrogations of the array surface. The system must be reliable and repeatable to allow for a channel-by-channel comparison of the array surface at different stages of the manufacturing process.
 
 
-This page will serve as a guide for running the software. 
 
-## Scanning the Array
 
-## Processing the Images
-
-## Troubleshooting
