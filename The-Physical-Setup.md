@@ -1,0 +1,1 @@
+This page will go over the physical set up of COCO.
