@@ -10,6 +10,7 @@ Activate the CNC python enviorment. This enviorment has all the libraries nessec
 To do this...
 
 `activate CNC`
+
 Once the python enviorment has been activate, we can now run the scripts in the folder. 
 
 ## Scanning the Array
