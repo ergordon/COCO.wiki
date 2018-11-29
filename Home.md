@@ -2,13 +2,13 @@ Welcome to the 3AxisThrusterArrayInterrogator wiki!
 
 Presenting...
 
-**C** - CNC
+# **C** - CNC
 
-**O** - Optical
+# **O** - Optical
 
-**C** - Channel
+# **C** - Channel
 
-**O** - Observer
+# **O** - Observer
 
 
 
