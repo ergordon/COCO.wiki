@@ -11,6 +11,7 @@ Presenting...
 **O** - Observer
 
 
+
 This Repository is for the Multi-mode Electrospray propulsion research at the University of Illinois at Urbana-Champaign. 
 The 3-axis CNC microscope array interrogator (renamed COCO) will be capable of reliable, repeatable interrogations of the multi-mode thruster array. The system will be modular to accept varying array sizes, specifically for the full-scale array and the upcoming sub-scale array. The eventual goal is to have a fully autonomous system to scan the surface of the array and assess the state of the surface pre-machining, post-boss featuring and post-welding.
 
