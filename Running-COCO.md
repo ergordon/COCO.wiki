@@ -71,7 +71,7 @@ Activate the tensorflow python environment. This environment has all the librari
 
 Once the python environment has been activate, we can now run the scripts in the folder. Run the channelDetection python script
 
-'python ChannelDetection.py'
+`python ChannelDetection.py`
 
 You will be prompted for the test name. Simply input whatever you named the test that was run. For example "FullScanTest". 
 You will also be prompted for the size of test dimensions (usually the size of the array). Simply put in the values inputted when running _coco.py_.
@@ -86,12 +86,12 @@ Once scanning is complete, you can close the anaconda prompt console with tensor
 ## Viewing Results
 After processing the stitched image, the following can be performed to show the surface profile. In the Anaconda Prompt Console with the CNC virtual environment running, run the following command.
 
-'python runPlotter'
+`python runPlotter`
 
 This will scan the .csv file and create the necessary plots for characterizing the array surface. This script produces a...
 * **ResultsFigures** -- A folder containing .jpg of all result figures.
 * **Test_Stats.txt** -- A file containing important stats regarding the thrusters surface.
 
-1. 'python runPlotter --compare True' - Compare data from two different test side by side
-2. 'python runPlotter --range True' - Define a range or section you wish to look at
-3. 'python runPlotter --compare True --range True' - Compare data and define a range.
+1. `python runPlotter --compare True` - Compare data from two different test side by side
+2. `python runPlotter --range True` - Define a range or section you wish to look at
+3. `python runPlotter --compare True --range True` - Compare data and define a range.
