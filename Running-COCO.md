@@ -59,21 +59,39 @@ Once all the rows have been stitched, you will stitch all of the stitched rows t
 4. Export the image and name it "Stitched.jpg" with superb quality. 
 
 ## Processing the Images
+To begin image processing, Open _Anocanda Prompt_ and navigate to the main folder. 
 
-If you selected to process the images at a later point by selecting _"N"_ after scanning you can return to post processing by doing the following.
+On the EPLab computer...
 
-First, just like before, navigate to the project folder, activate the CNC python environment and run the _main.py_ python script all in the Anaconda Prompt.
+`cd Desktop/COCO`
 
-`python main.py --path YOUR_FILENAME`
+Activate the tensorflow python environment. This environment has all the libraries necessary for running the tensorflow object detection neural network. To do this...
 
-For example, if when I ran coco.py I selected my filename to be "BetaTest11", then I would input...
+`activate tensorflow`
 
-`python main.py --path BetaTest11`
+Once the python environment has been activate, we can now run the scripts in the folder. Run the channelDetection python script
 
-## Image Results
+'python ChannelDetection.py'
 
-After processing the photos, the results are stored in a number of forms and locations.Within the test directory will be 2 new folders:
-1. **ImageResults** -- This folder has all the images with the bounding boxes observed. All image names correlate to their original photo one directory up.
-2. **ResultsFigures** -- This folder PDF of all the data points processed. These figures cover a range of observations from hole location to hole size/shape.
+You will be prompted for the test name. Simply input whatever you named the test that was run. For example "FullScanTest". 
+You will also be prompted for the size of test dimensions (usually the size of the array). Simply put in the values inputted when running _coco.py_.
 
-All the data is stored in a holes.csv which has all recorded data from post processing. 
+After inputting the parameters, the neural network will begin scanning the entire array. This is a time intensive operation and typically takes 2hours to finish scanning the complete 7x3.4cm array. This operation results in:
+* A _Channels_ folder containing images of _Dark_, _Grey_, and _Light_ channels with the sub-image detected in.
+* A _Detections_ folder containing each sub-image and the neural network visualized detections.
+* _Channels.csv_ with all the channel information we could want. 
+
+Once scanning is complete, you can close the anaconda prompt console with tensorflow.
+
+## Viewing Results
+After processing the stitched image, the following can be performed to show the surface profile. In the Anaconda Prompt Console with the CNC virtual environment running, run the following command.
+
+'python runPlotter'
+
+This will scan the .csv file and create the necessary plots for characterizing the array surface. This script produces a...
+* **ResultsFigures** -- A folder containing .jpg of all result figures.
+* **Test_Stats.txt** -- A file containing important stats regarding the thrusters surface.
+
+1. 'python runPlotter --compare True' - Compare data from two different test side by side
+2. 'python runPlotter --range True' - Define a range or section you wish to look at
+3. 'python runPlotter --compare True --range True' - Compare data and define a range.
