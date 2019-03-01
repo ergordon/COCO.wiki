@@ -48,15 +48,21 @@ This process is the most manual intensive and uses Microsoft Image Composite Edi
 * Initial Corner and Direction = orientation of CNC motion and all photos in one row or column
 * Angular range = Less than 360
 * Overlap: Vertical = 70%, Search Radius = 100%, Horizontal should be grayed out when stitching images in the row folder.
+![Image Row Sweep ICE Stitching](https://github.com/ergordon/COCO/blob/master/imgWiki/ICE.JPG)
 5. Click Next until you reach the "Export" tab.
 6. Save the image by the row name in the ImageResults folder as a *.jpeg with "Superb" quality.
 7. Repeat for every row.
 
 Once all the rows have been stitched, you will stitch all of the stitched rows together. 
 1. Import all of the row# stitched images created into ICE. All the setting will remain the same except for planar motion and now Horizontal=40% and vertical should be greyed out.
+![Stitching Stitched Rows Together](https://github.com/ergordon/COCO/blob/master/imgWiki/ICERows.JPG)
 2. Click Next and let the image stitch. Under the "Stitch" tab, zoom into the image. To the best of your ability, align the channels so that they are as straight as possible.
 3. Click Next. Under the "Crop" tab now, crop the image so that you only include the array.
 4. Export the image and name it "Stitched.jpg" with superb quality. 
+
+![Complete Stitched Image (Low Res)](https://github.com/ergordon/COCO/blob/master/imgWiki/Complete%20Stitch.JPG)
+
+Note: You could stitch all the the photos together and change the settings to create our final panorama. This however takes much longer in processing time, requires array to be fully scanned before starting the process, and is more difficult to check for errors. 
 
 ## Processing the Images
 To begin image processing, Open _Anocanda Prompt_ and navigate to the main folder. 
