@@ -18,7 +18,8 @@ For the initial set up:
 1. Ensure that the camera is powered on and connected to the computer. 
 2. Using the _AmScope_ application, position the CNC so that it views the corner of the thruster. 
  * This can be done manually by turning the lead screws on the CNC when powered off. 
- * Alternatively, the _CNC Controller_ application can be used with the CNC powered on and connected. With this option, the +X, +Y, -Y, -X, etc buttons can be used to maneuver the CNC. In addition, you must reset the CNC by unplugging and reconnecting it from the computer. 
+ * [Recommended] Alternatively, the _CNC Controller_ application can be used with the CNC powered on and connected. With this option, the +X, +Y, -Y, -X, etc buttons can be used to maneuver the CNC. In addition, you must reset the CNC by unplugging and reconnecting it from the computer. Your set up should look like this. The amount of array present in this image is the ideal starting location for test.
+![CNC Corner Location Calibration](https://github.com/ergordon/COCO/blob/master/imgWiki/calibration.JPG)
 4. Ensure that the CNC is powered on and connected to the computer. 
 
 The only script that will generate g-Code and take pictures of the array is _coco.py_. To run _coco.py_, simply type into the _Anaconda Prompt_
