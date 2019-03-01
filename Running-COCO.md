@@ -60,7 +60,7 @@ Once all the rows have been stitched, you will stitch all of the stitched rows t
 3. Click Next. Under the "Crop" tab now, crop the image so that you only include the array.
 4. Export the image and name it "Stitched.jpg" with superb quality. 
 
-![Complete Stitched Image (Low Res)](https://github.com/ergordon/COCO/blob/master/imgWiki/array.JPG)
+![Complete Stitched Image (Low Res)](https://github.com/ergordon/COCO/blob/master/imgWiki/array.jpg)
 
 Note: You could stitch all the the photos together and change the settings to create our final panorama. This however takes much longer in processing time, requires array to be fully scanned before starting the process, and is more difficult to check for errors. 
 
