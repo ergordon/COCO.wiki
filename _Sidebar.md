@@ -1,11 +1,11 @@
 # Wiki Menu
-* ### [Home][home]
-* ### [Running COCO][running]
-* ### [The Code][code]
-* ### [The Physical Setup][setup]
-* ### [Theory and Validation][valid]
-* ### [Analyzing Results][results]
-* ### [Troubleshooting][trouble]
+* **[Home][home]**
+* **[Running COCO][running]**
+* **[The Code][code]**
+* **[The Physical Setup][setup]**
+* **[Theory and Validation][valid]**
+* **[Analyzing Results][results]**
+* **[Troubleshooting][trouble]**
 
 [home]: https://github.com/ergordon/COCO/wiki
 [running]: https://github.com/ergordon/COCO/wiki/Running-COCO
