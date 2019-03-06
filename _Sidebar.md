@@ -3,7 +3,7 @@
 * ### [Running COCO][running]
 * ### [The Code][code]
 * ### [The Physical Setup][setup]
-* ### [The Theory and Validation][valid]
+* ### [Theory and Validation][valid]
 * ### [Analyzing Results][results]
 * ### [Troubleshooting][trouble]
 
